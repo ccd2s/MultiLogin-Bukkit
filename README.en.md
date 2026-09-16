@@ -5,11 +5,8 @@
 
 _✨ Coexisting Minecraft Authentication and Multiple BlessingSkin Authentication ✨_
 
-[![GitHub release](https://img.shields.io/github/release/CaaMoe/MultiLogin.svg)](https://github.com/CaaMoe/MultiLogin/releases/)
-[![GitHub license](https://img.shields.io/github/license/CaaMoe/MultiLogin?style=flat-square)](https://github.com/CaaMoe/MultiLogin/blob/master/LICENSE)
-[![QQ Group](https://img.shields.io/badge/QQ%20group-832210691-yellow?style=flat-square)](https://jq.qq.com/?_wv=1027&k=WrOTGIC7)
-[![Join our Discord](https://img.shields.io/discord/1225725211727499347.svg?logo=discord&label=)](https://discord.gg/HJXHCZRS)
-
+[![GitHub license](https://img.shields.io/github/license/ccd2s/MultiLogin-Bukkit?style=flat-square)](https://github.com/ccd2s/MultiLogin-Bukkit/blob/master/LICENSE)
+[![QQ Group](https://img.shields.io/badge/QQ%20group-597524393-yellow?style=flat-square)](https://qm.qq.com/q/nC2N5Y1UX0)
 </div>
 
 > [!WARNING]
@@ -31,7 +28,7 @@ MultiLogin is a plugin designed primarily for Minecraft proxy servers. It is int
 
 Requires at least `Java 21`. You do not need to install `authlib-injector`, but you do need [ProtocolLib](https://github.com/dmulloy2/ProtocolLib). You also do not need to add or change any `JVM` parameters.
 
-1. [Download](https://github.com/CaaMoe/MultiLogin/releases/latest) plugin
+1. [Download](https://github.com/ccd2s/MultiLogin-Bukkit/releases) plugin and [ProtocolLib](https://github.com/dmulloy2/ProtocolLib/releases)
 2. throw into plugins
 3. launch the server
 
@@ -44,27 +41,3 @@ See details in [Wiki](https://github.com/CaaMoe/MultiLogin/wiki)
 1. Clone this project
 2. Run `./gradlew shadowJar` / `gradlew shadowJar`
 3. Look for the files you need in `*/build/libs`
-
-Alternatively, you can
-
-1. [Fork](https://github.com/CaaMoe/MultiLogin/fork) this project
-2. Enable Actions
-3. Commit any file
-
-## BUG report
-
-[Weekly Ver](https://github.com/CaaMoe/MultiLogin/releases/tag/weekly) Click here, perhaps the issue you encountered has been fixed
-
-[832210691](https://jq.qq.com/?_wv=1027&k=WrOTGIC7) Click here to join the QQ communication group
-
-[new issue](https://github.com/CaaMoe/MultiLogin/issues/new) Click here to submit your question
-
-[Discord](https://discord.gg/HJXHCZRS) Join and chat with us
-
-## Contributors
-
-<a href="https://github.com/CaaMoe/MultiLogin/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=CaaMoe/MultiLogin"  alt="Contributor's head"/>
-</a>
-
-[Want to be Contributor?](https://github.com/CaaMoe/MultiLogin/pulls)
